@@ -91,9 +91,6 @@ and ENS and is available only through the challenge platform after registration.
 See [`data/README.md`](data/README.md) for the download link and the filenames
 the code expects.
 
-## Report
-
-A compact write-up of the method and results is in [`report/`](report/).
 
 ## Attribution
 

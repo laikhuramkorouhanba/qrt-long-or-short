@@ -62,7 +62,6 @@ qrt-asset-allocation-challenge/
 │   └── features.py       # feature engineering (imported by the notebook)
 ├── data/
 │   └── README.md         # how to download the data (not included here)
-├── report/               # compact write-up (see below)
 ├── requirements.txt
 ├── LICENSE
 └── .gitignore
@@ -109,11 +108,3 @@ feature engineering and modelling is original to this project.
 Code is released under the [MIT License](LICENSE). The competition data is not
 covered by this license and belongs to QRT and ENS.
 
-## Authors
-
-<!-- Add author names / handles here before publishing. -->
-- [AUTHOR 1]
-- [AUTHOR 2]
-- [AUTHOR 3]
-- [AUTHOR 4]
-- [AUTHOR 5]

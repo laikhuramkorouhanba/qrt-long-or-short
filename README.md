@@ -1,8 +1,8 @@
 # Asset Allocation Performance Forecasting
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+<!-- [Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Model](https://img.shields.io/badge/model-CatBoost-orange)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-MIT-green) -->
 
 A solution to the **Asset Allocation Performance forecasting** challenge
 (ENS Challenge Data #167, hosted by QRT): predict whether each portfolio

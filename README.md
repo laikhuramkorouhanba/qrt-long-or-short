@@ -5,7 +5,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green) -->
 
 A solution to the **Asset Allocation Performance forecasting** challenge
-(ENS Challenge Data #167, hosted by QRT): predict whether each portfolio
+(ENS Challenge Data, hosted by QRT): predict whether each portfolio
 allocation will move up or down in the next period, using a 20-day window of its
 past returns and signed trading volume.
 
